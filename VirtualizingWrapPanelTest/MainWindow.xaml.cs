@@ -43,7 +43,7 @@ namespace VirtualizingWrapPanelTest
         {
             get
             {
-                Debug.WriteLine($"> {Name}");
+                //Debug.WriteLine($"> {Name}");
                 return new SolidColorBrush(Color.FromArgb(0x20, 0x80, 0x20, 0x20));
             }
         }

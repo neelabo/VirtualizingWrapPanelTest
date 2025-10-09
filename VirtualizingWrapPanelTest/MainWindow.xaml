@@ -9,7 +9,7 @@
         Title="MainWindow" Height="450" Width="800">
 
     <Window.Resources>
-        <DataTemplate x:Key="YourItemTemplate">
+        <DataTemplate x:Key="TestItemTemplate">
             <StackPanel Margin="5">
                 <Rectangle Width="64" Height="64" Fill="{Binding ImageBrush}"/>
                 <TextBlock Text="{Binding Name}" Margin="2" HorizontalAlignment="Center"/>
@@ -30,7 +30,7 @@
                  VirtualizingPanel.VirtualizationMode="Recycling"
                  VirtualizingPanel.IsVirtualizingWhenGrouping="True"  
                  ItemsSource="{Binding Source={StaticResource GroupingItemsSource}}"
-                 ItemTemplate="{StaticResource YourItemTemplate}">
+                 ItemTemplate="{StaticResource TestItemTemplate}">
             
             <ItemsControl.ItemsPanel>
                 <ItemsPanelTemplate>
