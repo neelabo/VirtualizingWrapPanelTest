@@ -35,40 +35,19 @@
             <ItemsControl.ItemsPanel>
                 <ItemsPanelTemplate>
                     <vwp:VirtualizingWrapPanel/>
+                    <!--
+                    <VirtualizingStackPanel/>
+                    -->
                 </ItemsPanelTemplate>
             </ItemsControl.ItemsPanel>
 
             <ItemsControl.GroupStyle>
                 <GroupStyle>
-                    
                     <GroupStyle.Panel>
                         <ItemsPanelTemplate>
                             <VirtualizingStackPanel Orientation="Vertical"/>
                         </ItemsPanelTemplate>
                     </GroupStyle.Panel>
-
-                    <!-- orginal WPF style but with zero Margin on the ItemsPresenter -->
-                    <!--
-                    <GroupStyle.ContainerStyle>
-                        <Style TargetType="{x:Type GroupItem}">
-                            <Setter Property="Control.Template">
-                                <Setter.Value>
-                                    <ControlTemplate TargetType="{x:Type GroupItem}">
-                                        <StackPanel>
-                                            <ContentPresenter
-                                                Content="{TemplateBinding ContentControl.Content}"
-                                                ContentTemplate="{TemplateBinding ContentControl.ContentTemplate}"
-                                                ContentStringFormat="{TemplateBinding ContentControl.ContentStringFormat}"
-                                                Name="PART_Header" />
-                                            <ItemsPresenter Name="ItemsPresenter" Margin="0" />
-                                        </StackPanel>
-                                    </ControlTemplate>
-                                </Setter.Value>
-                            </Setter>
-                        </Style>
-                    </GroupStyle.ContainerStyle>
-                    -->
-                    
                 </GroupStyle>
             </ItemsControl.GroupStyle>
 
