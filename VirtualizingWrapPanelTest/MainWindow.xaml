@@ -21,9 +21,27 @@
                 <PropertyGroupDescription PropertyName="DateTime"/>
             </CollectionViewSource.GroupDescriptions>
         </CollectionViewSource>
+
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="20,10"/>
+            <Setter Property="MinWidth" Value="100"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+
+        <Style TargetType="ToggleButton">
+            <Setter Property="Padding" Value="20,10"/>
+            <Setter Property="MinWidth" Value="100"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
     </Window.Resources>
     
-    <Grid>
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="10">
+            <ToggleButton x:Name="ScrollButton" Content="Auto Scroll" Click="ScrollButton_Click" />
+            <Button x:Name="GCButton" Content="GC" Click="GCButton_Click" />
+            <TextBlock x:Name="HeapMemoryTextBlock" Text="" Margin="10" VerticalAlignment="Center"/>
+        </StackPanel>
+        
         <ListBox x:Name="ListBox"
                  VirtualizingPanel.IsVirtualizing="True"
                  VirtualizingPanel.ScrollUnit="Pixel"
@@ -52,5 +70,5 @@
             </ItemsControl.GroupStyle>
 
         </ListBox>
-    </Grid>
+    </DockPanel>
 </Window>
