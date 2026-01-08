@@ -21,6 +21,17 @@ namespace VirtualizingWrapPanelTest
             InitializeComponent();
             this.DataContext = this;
             Items = Enumerable.Range(1, 1000).Select(i => new TestItem(i)).ToList();
+
+            Loaded += MainWindow_Loaded;
+        }
+
+        private void MainWindow_Loaded(object sender, RoutedEventArgs e)
+        {
+            var lstbox = this.ListBox;
+            lstbox.SelectedIndex = 0;
+            var item = (ListBoxItem)lstbox.ItemContainerGenerator.ContainerFromItem(lstbox.SelectedItem);
+            if (item != null)
+                item.Focus();
         }
 
         public List<TestItem> Items { get; set; }
