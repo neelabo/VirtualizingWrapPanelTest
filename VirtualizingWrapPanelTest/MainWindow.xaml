@@ -11,7 +11,7 @@
     <Window.Resources>
         <DataTemplate x:Key="TestItemTemplate">
             <StackPanel Margin="5">
-                <Rectangle Width="64" Height="64" Fill="{Binding ImageBrush}"/>
+                <Rectangle Width="128" Height="128" Fill="{Binding ImageBrush}"/>
                 <TextBlock Text="{Binding Name}" Margin="2" HorizontalAlignment="Center"/>
             </StackPanel>
         </DataTemplate>
